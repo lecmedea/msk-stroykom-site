@@ -1,4 +1,4 @@
-Worker head geometry is adapted from MakeHuman hm08 base.obj, explicitly released under CC0 in September 2020.
+Worker anatomical geometry is adapted from MakeHuman hm08 base.obj, explicitly released under CC0 in September 2020.
 Original asset: https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
 Copyright holders before CC0: Data Collection AB, Joel Palmius, Jonas Hauquier.
 See MakeHuman-CC0.txt. Workwear, props, environment and runtime choreography are original project assets.
